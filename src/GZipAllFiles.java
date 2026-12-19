@@ -29,7 +29,7 @@ public class GZipAllFiles {
 					}
 				}  else { // this is the case if its an individual file instead of a directory
 					Runnable task = new GZipRunnable(f);
-					poll.submit(task);
+					pool.submit(task);
 				}
 			}
 		}
