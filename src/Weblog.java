@@ -8,6 +8,7 @@ public class Weblog {
         try (FileInputStream fin = new FileInputStream(args[0]);
              Reader in = new InputStreamReader(fin);
              BufferedReader bin = new BufferedReader(in)) {
+        	//for this one we did each stream with its own variables
 
             for (String entry = bin.readLine();
                  // loop the file line by line until theres none left
